@@ -41,24 +41,41 @@
       background: radial-gradient(circle at top left, #faf6ec 0%, #f3efe4 55%, #ece7da 100%);
     }
 
-    /* Royal Glassmorphic Top Header */
+    /* Fresh Light & Gradient Glassmorphic Top Header */
     .aedo-header {
-      background: linear-gradient(95deg, #0b132b 0%, #172554 52%, #1e1b4b 100%);
-      border-bottom: 1px solid rgba(251, 191, 36, 0.28);
-      box-shadow: 0 8px 28px -8px rgba(11, 19, 43, 0.55);
-      backdrop-filter: blur(12px);
+      background: linear-gradient(95deg, #ffffff 0%, #eef2ff 48%, #e0f2fe 100%);
+      color: #0f172a;
+      border-bottom: 1.5px solid #c7d2fe;
+      box-shadow: 0 8px 24px -10px rgba(79, 70, 229, 0.18);
+      backdrop-filter: blur(14px);
     }
     .aedo-header-btn {
-      background: rgba(255, 255, 255, 0.08);
-      border: 1px solid rgba(255, 255, 255, 0.14);
+      background: rgba(255, 255, 255, 0.85);
+      border: 1px solid #cbd5e1;
+      color: #1e293b;
       backdrop-filter: blur(8px);
       transition: transform 0.15s ease, background-color 0.15s ease, border-color 0.15s ease, box-shadow 0.15s ease;
     }
     .aedo-header-btn:hover {
-      background: rgba(255, 255, 255, 0.16);
-      border-color: rgba(251, 191, 36, 0.45);
+      background: #ffffff;
+      border-color: #6366f1;
       transform: translateY(-1px);
-      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
+      box-shadow: 0 4px 12px rgba(99, 102, 241, 0.18);
+    }
+    .aedo-header-capsule {
+      background: rgba(255, 255, 255, 0.82);
+      border: 1px solid #cbd5e1;
+    }
+    body.theme-dark .aedo-header {
+      background: linear-gradient(95deg, #0b132b 0%, #172554 52%, #1e1b4b 100%);
+      color: #f8fafc;
+      border-bottom-color: rgba(251, 191, 36, 0.28);
+    }
+    body.theme-dark .aedo-header-btn,
+    body.theme-dark .aedo-header-capsule {
+      background: rgba(255, 255, 255, 0.08);
+      border-color: rgba(255, 255, 255, 0.15);
+      color: #f1f5f9;
     }
 
     /* Elevated Surfaces & Smooth Transitions */
@@ -67,31 +84,43 @@
       transition: box-shadow 0.2s ease, border-color 0.2s ease, background-color 0.2s ease;
     }
     .day-hero-banner {
-      background: linear-gradient(135deg, #0f172a 0%, #1e1b4b 58%, #312e81 100%);
-      color: #f8fafc;
+      background: linear-gradient(135deg, #ffffff 0%, #eef2ff 45%, #e0f2fe 82%, #fef9c3 100%);
+      color: #0f172a;
       position: relative;
       overflow: hidden;
-      box-shadow: 0 16px 36px -14px rgba(30, 27, 75, 0.48);
+      border: 1.5px solid #c7d2fe;
+      box-shadow: 0 14px 34px -14px rgba(79, 70, 229, 0.20), 0 2px 8px -2px rgba(15, 23, 42, 0.05);
     }
     .day-hero-banner::before {
       content: '';
       position: absolute;
       top: -60px;
       right: -40px;
-      width: 240px;
-      height: 240px;
-      background: radial-gradient(circle, rgba(251, 191, 36, 0.22) 0%, rgba(251, 191, 36, 0) 70%);
+      width: 260px;
+      height: 260px;
+      background: radial-gradient(circle, rgba(251, 191, 36, 0.25) 0%, rgba(251, 191, 36, 0) 70%);
       pointer-events: none;
     }
     .day-hero-banner::after {
       content: '';
       position: absolute;
       bottom: -80px;
-      left: 18%;
-      width: 260px;
-      height: 200px;
-      background: radial-gradient(circle, rgba(56, 189, 248, 0.14) 0%, rgba(56, 189, 248, 0) 72%);
+      left: 14%;
+      width: 280px;
+      height: 210px;
+      background: radial-gradient(circle, rgba(99, 102, 241, 0.14) 0%, rgba(99, 102, 241, 0) 72%);
       pointer-events: none;
+    }
+    body.theme-dark .day-hero-banner h1 { color: #ffffff !important; }
+    body.theme-dark .day-hero-banner p { color: #cbd5e1 !important; }
+    body.theme-dark .aedo-header .text-slate-900 { color: #ffffff !important; }
+    body.theme-dark .aedo-header .text-indigo-700,
+    body.theme-dark .aedo-header .text-indigo-800,
+    body.theme-dark .aedo-header .text-indigo-900 { color: #fde68a !important; }
+    body.theme-dark .day-hero-banner {
+      background: linear-gradient(135deg, #0f172a 0%, #1e1b4b 58%, #312e81 100%);
+      color: #f8fafc;
+      border-color: rgba(251, 191, 36, 0.25);
     }
     .day-hero-title {
       font-family: 'Plus Jakarta Sans', 'Noto Sans Devanagari', sans-serif;
@@ -226,8 +255,8 @@
     .study-content th:last-child, .study-content td:last-child { border-right: none; }
     .study-content tr:last-child td { border-bottom: none; }
     .study-content th {
-      background: linear-gradient(180deg, #1e293b 0%, #0f172a 100%);
-      color: #fde68a;
+      background: linear-gradient(180deg, #eef2ff 0%, #e0e7ff 100%);
+      color: #1e1b4b;
       font-family: 'Plus Jakarta Sans', 'Noto Sans Devanagari', sans-serif;
       font-weight: 700;
       letter-spacing: 0.01em;
@@ -241,8 +270,11 @@
       transition: background-color 0.15s ease;
     }
 
-    /* Gallery-Style Visual SVG Frames + Click-to-Zoom Cue */
-    .study-content .svg-wrap {
+    /* Gallery-Style Visual SVG Frames + Universal Click-to-Zoom Cue (ALL 139 SVGs across GS, Bihar, CA, Maths) */
+    .study-content .svg-wrap,
+    .study-content .svg-container,
+    .study-content .svg-diagram,
+    .study-content figure:has(svg) {
       position: relative;
       background: linear-gradient(180deg, #ffffff 0%, #f8fafc 100%);
       border: 1.5px solid #cbd5e1;
@@ -255,12 +287,18 @@
       cursor: zoom-in;
       transition: transform 0.2s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.2s ease, border-color 0.2s ease;
     }
-    .study-content .svg-wrap:hover {
+    .study-content .svg-wrap:hover,
+    .study-content .svg-container:hover,
+    .study-content .svg-diagram:hover,
+    .study-content figure:has(svg):hover {
       transform: translateY(-2px);
       border-color: #6366f1;
       box-shadow: 0 18px 36px -12px rgba(79, 70, 229, 0.22);
     }
-    .study-content .svg-wrap::after {
+    .study-content .svg-wrap::after,
+    .study-content .svg-container::after,
+    .study-content .svg-diagram::after,
+    .study-content figure:has(svg)::after {
       content: '🔍 Tap to Zoom';
       position: absolute;
       top: 10px;
@@ -273,21 +311,25 @@
       border: 1px solid #c7d2fe;
       padding: 2px 8px;
       border-radius: 999px;
-      opacity: 0.82;
+      opacity: 0.85;
       pointer-events: none;
       transition: opacity 0.15s ease, background-color 0.15s ease;
     }
-    .study-content .svg-wrap:hover::after {
+    .study-content .svg-wrap:hover::after,
+    .study-content .svg-container:hover::after,
+    .study-content .svg-diagram:hover::after,
+    .study-content figure:has(svg):hover::after {
       opacity: 1;
       background: #4f46e5;
       color: #ffffff;
       border-color: #4f46e5;
     }
-    .study-content .svg-wrap svg {
+    .study-content svg {
       max-width: 100%;
       height: auto;
       margin: 0 auto;
       border-radius: 8px;
+      cursor: zoom-in;
     }
     .study-content .svg-caption {
       display: inline-block;
@@ -489,6 +531,155 @@
       background: #0b1120 !important;
       border-color: #26344f !important;
       color: #e2e8f0 !important;
+    }
+
+
+    /* Eye-Comfort Reading Mode (Warm Low-Blue-Light Sepia Paper) */
+    body.theme-reading {
+      background: radial-gradient(circle at top left, #f7eedb 0%, #f3e8d0 55%, #ebddc0 100%);
+      color: #3a2d1e;
+    }
+    body.theme-reading .aedo-header {
+      background: linear-gradient(95deg, #fbf5e6 0%, #f4e6c8 50%, #efdcba 100%);
+      color: #3a2d1e;
+      border-bottom-color: #dbc69c;
+      box-shadow: 0 8px 22px -10px rgba(101, 74, 38, 0.16);
+    }
+    body.theme-reading .aedo-header-btn,
+    body.theme-reading .aedo-header-capsule,
+    body.theme-reading #themeSelect {
+      background: rgba(255, 250, 240, 0.88);
+      border-color: #d6be92;
+      color: #3f2f1c;
+    }
+    body.theme-reading .aedo-header-btn:hover {
+      background: #fffaf0;
+      border-color: #b45309;
+      box-shadow: 0 4px 10px rgba(146, 98, 42, 0.16);
+    }
+    body.theme-reading .day-hero-banner {
+      background: linear-gradient(135deg, #fcf7ea 0%, #f6ebd2 52%, #efe0be 100%);
+      color: #3a2d1e;
+      border-color: #dac499;
+      box-shadow: 0 12px 30px -14px rgba(101, 74, 38, 0.18);
+    }
+    body.theme-reading .day-hero-banner h1 { color: #2f2214 !important; }
+    body.theme-reading .day-hero-banner p { color: #5c4932 !important; }
+    body.theme-reading .surface-card,
+    body.theme-reading .notebook-surface {
+      background-color: #fbf5e6 !important;
+      background-image: none !important;
+      border-color: #e1d0af !important;
+      color: #3a2d1e !important;
+      box-shadow: 0 10px 28px -14px rgba(96, 70, 35, 0.16);
+    }
+    body.theme-reading #sidebar {
+      background-color: #f7eedb !important;
+      border-color: #e1d0af !important;
+    }
+    body.theme-reading #btnToggleQuickMenu {
+      background: linear-gradient(90deg, #f3e3c1 0%, #ebd5a7 100%) !important;
+      border-color: #d5ba86 !important;
+      color: #3e2d18 !important;
+    }
+    body.theme-reading #searchDays {
+      background-color: #fbf5e6;
+      border-color: #dac499;
+      color: #3a2d1e;
+    }
+    body.theme-reading .study-content {
+      color: #382b1d;
+      line-height: 1.85;
+      letter-spacing: 0.01em;
+    }
+    body.theme-reading .study-content h2 { color: #7c2d12; border-bottom-color: #d97706; }
+    body.theme-reading .study-content h3 { color: #1f4e3d; border-left-color: #b45309; }
+    body.theme-reading .study-content .red-ink { color: #8c2d19; }
+    body.theme-reading .study-content .green-ink { color: #1f513f; }
+    body.theme-reading .study-content .purple-ink { color: #5b3a70; }
+    body.theme-reading .study-content .story-box,
+    body.theme-reading .study-content .callout-box {
+      background: linear-gradient(135deg, #f8ecd2 0%, #f4e4c2 100%);
+      border-color: #dab982;
+      border-left-color: #b45309;
+      color: #3f2d17;
+    }
+    body.theme-reading .study-content .story-title { color: #92400e; }
+    body.theme-reading .study-content .note-box,
+    body.theme-reading .study-content .info-box {
+      background: linear-gradient(135deg, #eef2e5 0%, #e6edd9 100%);
+      border-color: #b7c9a3;
+      border-left-color: #4d7c4f;
+      color: #263a28;
+    }
+    body.theme-reading .study-content .note-box-title { color: #2f5e35; }
+    body.theme-reading .study-content .explain-first-box,
+    body.theme-reading .study-content .concept-card {
+      background: #f9f1df;
+      border-color: #dfd0b0;
+      color: #3a2d1e;
+    }
+    body.theme-reading .study-content table {
+      background: #fcf7eb;
+      border-color: #dcc79e;
+    }
+    body.theme-reading .study-content th {
+      background: linear-gradient(180deg, #efe0bf 0%, #e6d1a8 100%);
+      color: #3c2a12;
+      border-color: #d5bc8d;
+    }
+    body.theme-reading .study-content td { border-color: #e7d9bc; }
+    body.theme-reading .study-content tbody tr:nth-child(even) { background-color: #f6ecd9; }
+    body.theme-reading .study-content tbody tr:hover { background-color: #efe1c4; }
+    body.theme-reading .study-content .hl {
+      background: linear-gradient(120deg, #f2d785 0%, #f7e4a3 100%);
+      color: #3b2a10;
+      box-shadow: inset 0 -1.5px 0 rgba(180, 83, 9, 0.25);
+    }
+    body.theme-reading .study-content .svg-wrap,
+    body.theme-reading .study-content .svg-container,
+    body.theme-reading .study-content .svg-diagram {
+      background: #faf3e3;
+      border-color: #dcc79e;
+    }
+    body.theme-reading .study-content svg {
+      filter: sepia(0.14) brightness(0.97) contrast(0.96);
+    }
+    body.theme-reading .study-content .svg-caption {
+      background: #f3e7cd;
+      border-color: #dcc79e;
+      color: #4a3822;
+    }
+    body.theme-reading .vocab-word { border-bottom-color: #92400e; }
+    body.theme-reading .vocab-word:hover { background-color: rgba(180, 83, 9, 0.14); }
+    body.theme-reading .tm-box {
+      background: #f8eed9 !important;
+      border-color: #dcc79e !important;
+      color: #3a2d1e !important;
+    }
+    body.theme-reading .tm-sub {
+      background: #fbf5e6 !important;
+      border-color: #e1d0af !important;
+      color: #3a2d1e !important;
+    }
+    body.theme-dark #themeSelect {
+      background-color: #1e293b !important;
+      border-color: rgba(255, 255, 255, 0.20) !important;
+      color: #f8fafc !important;
+    }
+    body.theme-dark #themeSelect option {
+      background-color: #0f172a;
+      color: #f8fafc;
+    }
+    body.theme-dark #btnToggleQuickMenu {
+      background: linear-gradient(90deg, #1e293b 0%, #312e81 100%) !important;
+      border-color: #475569 !important;
+      color: #f8fafc !important;
+    }
+    body.theme-dark .study-content .explain-first-box {
+      background: #162036;
+      border-color: #334155;
+      color: #e2e8f0;
     }
 
     /* Blur & Recall Active Recall Mode */
@@ -725,11 +916,11 @@
 <body class="theme-notebook bg-stone-100 text-slate-900 min-h-screen flex flex-col">
 
   <!-- TOP NAVIGATION BAR -->
-  <header class="sticky top-0 z-30 aedo-header text-white no-print">
+  <header class="sticky top-0 z-30 aedo-header no-print">
     <div class="max-w-[1600px] mx-auto px-3 sm:px-4 h-14 flex items-center justify-between gap-2">
       <!-- Left: Menu Toggle + Royal Brand -->
       <div class="flex items-center gap-2.5 shrink-0">
-        <button id="btnToggleSidebar" class="aedo-header-btn w-9 h-9 rounded-xl text-slate-100 font-bold text-base flex items-center justify-center shrink-0" title="Show / Hide 90-Day Sidebar Menu" aria-label="Toggle 90-Day Menu">
+        <button id="btnToggleSidebar" class="aedo-header-btn w-9 h-9 rounded-xl text-indigo-900 font-bold text-base flex items-center justify-center shrink-0" title="Show / Hide 90-Day Sidebar Menu" aria-label="Toggle 90-Day Menu">
           ☰
         </button>
         <div class="flex items-center gap-2 shrink-0">
@@ -763,10 +954,10 @@
           </span>
           <div class="leading-tight">
             <div class="flex items-center gap-1.5 whitespace-nowrap">
-              <span class="font-extrabold text-sm sm:text-[15px] tracking-tight text-white">BPSC AEDO</span>
+              <span class="font-extrabold text-sm sm:text-[15px] tracking-tight text-slate-900">BPSC AEDO</span>
               <span class="px-1.5 py-0.5 rounded-md bg-gradient-to-r from-amber-400 to-yellow-300 text-slate-950 text-[10px] font-extrabold leading-none">2026</span>
             </div>
-            <div class="text-[10px] text-amber-300/90 font-medium whitespace-nowrap hidden xl:block">Advt. 16/2026 • 90-Day Study &amp; CBT Hub</div>
+            <div class="text-[10px] text-indigo-700 font-semibold whitespace-nowrap hidden xl:block">Advt. 16/2026 • 90-Day Study &amp; CBT Hub</div>
           </div>
         </div>
       </div>
@@ -774,38 +965,39 @@
       <!-- Right: Uniform-Height Executive Command Clusters (Zero Wrapping) -->
       <div class="flex items-center gap-1.5 sm:gap-2 overflow-x-auto no-scrollbar py-1">
         <!-- Global Spotlight Search -->
-        <button id="btnGlobalSearch" class="aedo-header-btn h-8 px-2.5 rounded-xl text-xs font-semibold text-sky-200 inline-flex items-center gap-1.5 whitespace-nowrap shrink-0" title="Search across all 50 days, PYQs, MCQs &amp; Vocab (Ctrl+K)">
-          <span>🔍</span><span class="hidden md:inline">Search</span><kbd class="hidden 2xl:inline text-[10px] px-1 py-0.5 rounded bg-white/15 text-slate-200 font-mono leading-none">⌘K</kbd>
+        <button id="btnGlobalSearch" class="aedo-header-btn h-8 px-2.5 rounded-xl text-xs font-bold text-indigo-800 inline-flex items-center gap-1.5 whitespace-nowrap shrink-0" title="Search across all 50 days, PYQs, MCQs &amp; Vocab (Ctrl+K)">
+          <span>🔍</span><span class="hidden md:inline">Search</span><kbd class="hidden 2xl:inline text-[10px] px-1 py-0.5 rounded bg-indigo-100 text-indigo-700 font-mono leading-none">⌘K</kbd>
         </button>
 
         <!-- Unified Study Tools Capsule -->
-        <div class="inline-flex items-center h-8 rounded-xl bg-white/8 border border-white/14 divide-x divide-white/12 overflow-hidden shrink-0">
-          <button id="btnStudyTimer" class="h-full px-2.5 hover:bg-white/12 text-xs font-semibold text-amber-200 inline-flex items-center gap-1.5 whitespace-nowrap transition" title="2h 30m BPSC Routine Pomodoro Timer &amp; Study Streak">
-            <span>⏱️</span><span id="headerTimerReadout" class="font-mono text-[11px] font-bold">Timer</span><span id="headerStreakBadge" class="px-1.5 py-0.5 rounded-md bg-amber-400/20 text-amber-300 text-[10px] font-extrabold leading-none">🔥1d</span>
+        <div class="aedo-header-capsule inline-flex items-center h-8 rounded-xl divide-x divide-slate-200/80 overflow-hidden shrink-0">
+          <button id="btnStudyTimer" class="h-full px-2.5 hover:bg-amber-50 text-xs font-bold text-amber-800 inline-flex items-center gap-1.5 whitespace-nowrap transition" title="2h 30m BPSC Routine Pomodoro Timer &amp; Study Streak">
+            <span>⏱️</span><span id="headerTimerReadout" class="font-mono text-[11px] font-bold">Timer</span><span id="headerStreakBadge" class="px-1.5 py-0.5 rounded-md bg-amber-100 text-amber-800 text-[10px] font-extrabold leading-none">🔥1d</span>
           </button>
-          <button id="btnBlurRecall" class="h-full px-2.5 hover:bg-white/12 text-xs font-semibold text-amber-300 inline-flex items-center gap-1 whitespace-nowrap transition" title="Blur highlighted facts to test memory">
+          <button id="btnBlurRecall" class="h-full px-2.5 hover:bg-indigo-50 text-xs font-bold text-indigo-800 inline-flex items-center gap-1 whitespace-nowrap transition" title="Blur highlighted facts to test memory">
             <span>👁️</span><span class="hidden lg:inline">Blur</span>
           </button>
-          <button id="btnHighlighterMode" class="h-full px-2.5 hover:bg-white/12 text-xs font-semibold text-yellow-200 inline-flex items-center gap-1 whitespace-nowrap transition" title="Select any text to highlight or explain words. Turn ON for instant 1-drag highlighting!">
+          <button id="btnHighlighterMode" class="h-full px-2.5 hover:bg-yellow-50 text-xs font-bold text-amber-700 inline-flex items-center gap-1 whitespace-nowrap transition" title="Select any text to highlight or explain words. Turn ON for instant 1-drag highlighting!">
             <span>🖍️</span><span class="hidden 2xl:inline">Highlight</span>
           </button>
-          <button id="btnMyHighlights" class="h-full px-2.5 hover:bg-white/12 text-xs font-semibold text-emerald-300 inline-flex items-center gap-1 whitespace-nowrap transition" title="View &amp; manage all your custom highlights">
+          <button id="btnMyHighlights" class="h-full px-2.5 hover:bg-emerald-50 text-xs font-bold text-emerald-700 inline-flex items-center gap-1 whitespace-nowrap transition" title="View &amp; manage all your custom highlights">
             <span>📑</span><span id="myHighlightsCount" class="text-[11px] font-extrabold">0</span>
           </button>
         </div>
 
         <!-- Font Size Capsule -->
-        <div class="hidden sm:inline-flex items-center h-8 rounded-xl bg-white/8 border border-white/14 px-1.5 gap-1 shrink-0">
+        <div class="aedo-header-capsule hidden sm:inline-flex items-center h-8 rounded-xl px-1.5 gap-1 shrink-0">
           <button id="btnFontDec" class="text-[11px] font-extrabold px-1.5 py-0.5 rounded-lg hover:bg-white/15 hover:text-amber-300 transition" title="Decrease font">A-</button>
-          <span id="fontSizeReadout" class="text-[11px] text-slate-300 font-mono w-7 text-center">17px</span>
+          <span id="fontSizeReadout" class="text-[11px] text-slate-600 font-mono font-bold w-7 text-center">17px</span>
           <button id="btnFontInc" class="text-[11px] font-extrabold px-1.5 py-0.5 rounded-lg hover:bg-white/15 hover:text-amber-300 transition" title="Increase font">A+</button>
         </div>
 
-        <!-- Theme Switcher -->
-        <select id="themeSelect" class="h-8 bg-slate-900/90 border border-amber-400/35 text-xs font-semibold rounded-xl px-2.5 text-slate-100 focus:outline-none focus:ring-2 focus:ring-amber-400/50 cursor-pointer shrink-0">
-          <option value="notebook">📓 Notebook</option>
+        <!-- Theme Switcher (Light / Reading Eye-Comfort / Dark / Notebook) -->
+        <select id="themeSelect" title="Switch Theme: Light, Reading (Eye Comfort), Dark, Notebook" class="h-8 bg-white/90 border border-indigo-200 text-xs font-bold rounded-xl px-2.5 text-slate-800 focus:outline-none focus:ring-2 focus:ring-indigo-400/50 cursor-pointer shrink-0 shadow-xs">
           <option value="light">☀️ Light</option>
+          <option value="reading">👁️ Reading</option>
           <option value="dark">🌙 Dark</option>
+          <option value="notebook">📓 Notebook</option>
         </select>
 
         <!-- Primary Print / PDF CTA -->
@@ -828,7 +1020,7 @@
       <div class="p-2.5 border-b border-slate-200 space-y-2">
         <!-- Menu Toggle Row -->
         <div class="flex items-center gap-1.5">
-          <button id="btnToggleQuickMenu" class="flex-1 px-3 py-2 rounded-xl text-xs font-extrabold bg-gradient-to-r from-slate-900 via-indigo-950 to-slate-900 hover:from-indigo-950 hover:to-slate-800 text-amber-300 flex items-center justify-between shadow-sm transition">
+          <button id="btnToggleQuickMenu" class="flex-1 px-3 py-2 rounded-xl text-xs font-extrabold bg-gradient-to-r from-indigo-100 via-sky-100 to-violet-100 hover:from-indigo-200 hover:to-violet-200 border border-indigo-200 text-indigo-950 flex items-center justify-between shadow-xs transition">
             <span class="flex items-center gap-1.5"><span>☰</span><span>Hub Menu</span></span>
             <span id="quickMenuChevron" class="text-[11px] transition-transform duration-200">▾</span>
           </button>
@@ -1045,12 +1237,18 @@
   <!-- SVG VISUAL LIGHTBOX ZOOM MODAL -->
   <div id="svgLightboxModal" class="fixed inset-0 z-[90] hidden items-center justify-center bg-slate-950/85 p-4 no-print">
     <div class="relative w-full max-w-5xl bg-white rounded-2xl shadow-2xl border border-slate-200 overflow-hidden">
-      <div class="flex items-center justify-between px-4 py-3 bg-gradient-to-r from-slate-900 via-indigo-950 to-slate-900 text-white">
+      <div class="flex flex-wrap items-center justify-between gap-2 px-4 py-3 bg-gradient-to-r from-slate-900 via-indigo-950 to-slate-900 text-white">
         <div class="flex items-center gap-2 min-w-0">
           <span class="text-amber-400">🖼️</span>
           <span id="svgLightboxTitle" class="text-xs sm:text-sm font-bold truncate">Visual Diagram — Zoom View</span>
         </div>
-        <button id="btnCloseSvgLightbox" class="px-3 py-1 rounded-full bg-white/15 hover:bg-white/25 text-xs font-bold text-white transition">✕ Close (Esc)</button>
+        <div class="flex items-center gap-1.5 shrink-0">
+          <button id="btnSvgZoomOut" class="px-2.5 py-1 rounded-lg bg-white/12 hover:bg-white/25 text-xs font-extrabold text-amber-300 transition" title="Zoom Out">➖</button>
+          <span id="svgZoomReadout" class="text-[11px] font-mono font-bold text-slate-200 w-10 text-center">100%</span>
+          <button id="btnSvgZoomIn" class="px-2.5 py-1 rounded-lg bg-white/12 hover:bg-white/25 text-xs font-extrabold text-amber-300 transition" title="Zoom In">➕</button>
+          <button id="btnSvgZoomReset" class="px-2 py-1 rounded-lg bg-white/12 hover:bg-white/25 text-[11px] font-bold text-sky-200 transition" title="Reset Zoom">Reset</button>
+          <button id="btnCloseSvgLightbox" class="ml-1 px-3 py-1 rounded-full bg-rose-500/80 hover:bg-rose-500 text-xs font-bold text-white transition">✕ Close</button>
+        </div>
       </div>
       <div id="svgLightboxCanvas" class="p-4 sm:p-6 bg-slate-50 overflow-auto max-h-[82vh] flex items-center justify-center"></div>
     </div>
@@ -1283,7 +1481,7 @@
       }
 
       function applyThemeAndFont() {
-        document.body.classList.remove('theme-notebook', 'theme-light', 'theme-dark');
+        document.body.classList.remove('theme-notebook', 'theme-light', 'theme-dark', 'theme-reading');
         document.body.classList.add('theme-' + (state.theme || 'notebook'));
         document.getElementById('themeSelect').value = state.theme || 'notebook';
         document.documentElement.style.setProperty('--study-font-size', (state.fontSize || 17) + 'px');
@@ -1453,68 +1651,68 @@
 
         main.innerHTML = `
           <div class="max-w-5xl mx-auto space-y-4">
-            <!-- Day Premium Executive Hero Card -->
-            <div class="day-hero-banner rounded-3xl p-5 sm:p-6 animate-fade-in border border-amber-400/20">
+            <!-- Day Premium Light-Gradient Executive Hero Card -->
+            <div class="day-hero-banner rounded-3xl p-5 sm:p-6 animate-fade-in">
               <!-- Top Meta Row + Action Buttons -->
               <div class="relative z-10 flex flex-wrap items-center justify-between gap-3">
                 <div class="flex flex-wrap items-center gap-2 text-[11px] font-bold">
-                  <span class="px-3 py-1 rounded-full bg-gradient-to-r from-amber-300 via-amber-400 to-yellow-400 text-slate-950 shadow-md tracking-wide uppercase">★ Day ${currentDay} / 90</span>
-                  <span class="px-2.5 py-1 rounded-full bg-white/10 text-sky-200 border border-white/15 backdrop-blur-sm">Phase ${meta.phase} • 2h 30m</span>
-                  ${heroBadgeTitle ? `<span class="px-2.5 py-1 rounded-full bg-amber-400/15 text-amber-200 border border-amber-300/35">${heroBadgeTitle}</span>` : ''}
-                  ${prevScore ? `<span class="px-2.5 py-1 rounded-full bg-emerald-400/20 text-emerald-200 border border-emerald-300/35">🏆 Best: ${prevScore.net.toFixed(2)} / 40</span>` : ''}
+                  <span class="px-3 py-1 rounded-full bg-gradient-to-r from-indigo-600 via-blue-600 to-violet-600 text-white shadow-sm tracking-wide uppercase">★ Day ${currentDay} / 90</span>
+                  <span class="px-2.5 py-1 rounded-full bg-white/85 text-indigo-800 border border-indigo-200 shadow-2xs">Phase ${meta.phase} • 2h 30m</span>
+                  ${heroBadgeTitle ? `<span class="px-2.5 py-1 rounded-full bg-amber-100/90 text-amber-900 border border-amber-300">${heroBadgeTitle}</span>` : ''}
+                  ${prevScore ? `<span class="px-2.5 py-1 rounded-full bg-emerald-100/90 text-emerald-800 border border-emerald-300">🏆 Best: ${prevScore.net.toFixed(2)} / 40</span>` : ''}
                 </div>
                 <div class="flex items-center gap-2 no-print shrink-0">
-                  <button id="btnDayPrintPdf" class="px-3.5 py-2 rounded-xl text-xs font-bold bg-white/10 hover:bg-white/20 border border-white/20 text-white backdrop-blur-sm transition" title="Print or Export PDF for this Day &amp; Section">
+                  <button id="btnDayPrintPdf" class="px-3.5 py-2 rounded-xl text-xs font-bold bg-white/90 hover:bg-white border border-indigo-200 text-indigo-900 shadow-xs transition" title="Print or Export PDF for this Day &amp; Section">
                     🖨️ Print / PDF
                   </button>
-                  <button id="btnMarkComplete" class="px-4 py-2 rounded-xl text-xs font-extrabold transition shadow-lg ${
+                  <button id="btnMarkComplete" class="px-4 py-2 rounded-xl text-xs font-extrabold transition shadow-md ${
                     isDone
-                      ? 'bg-gradient-to-r from-emerald-500 to-teal-500 text-white shadow-emerald-950/40'
-                      : 'bg-gradient-to-r from-amber-300 to-amber-500 hover:from-amber-200 hover:to-amber-400 text-slate-950 shadow-amber-950/40'
+                      ? 'bg-gradient-to-r from-emerald-500 to-teal-500 text-white'
+                      : 'bg-gradient-to-r from-amber-400 to-orange-400 hover:from-amber-300 hover:to-orange-300 text-slate-950'
                   }">
                     ${isDone ? '✓ Completed' : '✓ Mark Complete'}
                   </button>
                 </div>
               </div>
 
-              <!-- Structured Title + Interactive 4-Subject Agenda Grid -->
-              <div class="relative z-10 mt-4">
-                <h1 class="text-lg sm:text-xl font-extrabold text-white tracking-tight leading-snug line-clamp-2" style="font-family:'Playfair Display','Plus Jakarta Sans','Noto Sans Devanagari',serif;">
+              <!-- Structured Title + Interactive 4-Subject Light-Glass Agenda Grid -->
+              <div class="relative z-10 mt-3.5">
+                <h1 class="text-lg sm:text-xl font-extrabold text-slate-900 tracking-tight leading-snug line-clamp-2" style="font-family:'Playfair Display','Plus Jakarta Sans','Noto Sans Devanagari',serif;">
                   ${heroMainSubtitle}
                 </h1>
                 <div class="grid grid-cols-2 lg:grid-cols-4 gap-2.5 mt-3.5 no-print">
-                  <button data-tab="gs" class="study-tab-btn text-left p-2.5 rounded-xl border transition ${currentTab === 'gs' ? 'bg-rose-500/25 border-rose-300/60 ring-1 ring-rose-300/40' : 'bg-white/7 hover:bg-white/12 border-white/12'}">
-                    <div class="flex items-center justify-between text-[10px] font-extrabold uppercase tracking-wider text-rose-300"><span>📘 1. GS</span><span>45m</span></div>
-                    <div class="text-[11.5px] font-semibold text-slate-100 mt-1 truncate">${meta.gs}</div>
+                  <button data-tab="gs" class="study-tab-btn text-left p-2.5 rounded-xl border transition ${currentTab === 'gs' ? 'bg-gradient-to-br from-rose-50 to-pink-100/80 border-rose-400 shadow-sm ring-1 ring-rose-300' : 'bg-white/80 hover:bg-white border-indigo-100/90'}">
+                    <div class="flex items-center justify-between text-[10px] font-extrabold uppercase tracking-wider text-rose-700"><span>📘 1. GS</span><span>45m</span></div>
+                    <div class="text-[11.5px] font-bold text-slate-800 mt-1 truncate">${meta.gs}</div>
                   </button>
-                  <button data-tab="bihar" class="study-tab-btn text-left p-2.5 rounded-xl border transition ${currentTab === 'bihar' ? 'bg-amber-500/25 border-amber-300/60 ring-1 ring-amber-300/40' : 'bg-white/7 hover:bg-white/12 border-white/12'}">
-                    <div class="flex items-center justify-between text-[10px] font-extrabold uppercase tracking-wider text-amber-300"><span>🏛️ 2. Bihar / Lang</span><span>35m</span></div>
-                    <div class="text-[11.5px] font-semibold text-slate-100 mt-1 truncate">${meta.bihar}</div>
+                  <button data-tab="bihar" class="study-tab-btn text-left p-2.5 rounded-xl border transition ${currentTab === 'bihar' ? 'bg-gradient-to-br from-amber-50 to-orange-100/80 border-amber-400 shadow-sm ring-1 ring-amber-300' : 'bg-white/80 hover:bg-white border-indigo-100/90'}">
+                    <div class="flex items-center justify-between text-[10px] font-extrabold uppercase tracking-wider text-amber-800"><span>🏛️ 2. Bihar / Lang</span><span>35m</span></div>
+                    <div class="text-[11.5px] font-bold text-slate-800 mt-1 truncate">${meta.bihar}</div>
                   </button>
-                  <button data-tab="ca" class="study-tab-btn text-left p-2.5 rounded-xl border transition ${currentTab === 'ca' ? 'bg-emerald-500/25 border-emerald-300/60 ring-1 ring-emerald-300/40' : 'bg-white/7 hover:bg-white/12 border-white/12'}">
-                    <div class="flex items-center justify-between text-[10px] font-extrabold uppercase tracking-wider text-emerald-300"><span>📰 3. Current Affairs</span><span>10m</span></div>
-                    <div class="text-[11.5px] font-semibold text-slate-100 mt-1 truncate">${meta.ca}</div>
+                  <button data-tab="ca" class="study-tab-btn text-left p-2.5 rounded-xl border transition ${currentTab === 'ca' ? 'bg-gradient-to-br from-emerald-50 to-teal-100/80 border-emerald-400 shadow-sm ring-1 ring-emerald-300' : 'bg-white/80 hover:bg-white border-indigo-100/90'}">
+                    <div class="flex items-center justify-between text-[10px] font-extrabold uppercase tracking-wider text-emerald-700"><span>📰 3. Current Affairs</span><span>10m</span></div>
+                    <div class="text-[11.5px] font-bold text-slate-800 mt-1 truncate">${meta.ca}</div>
                   </button>
-                  <button data-tab="aptitude" class="study-tab-btn text-left p-2.5 rounded-xl border transition ${currentTab === 'aptitude' ? 'bg-purple-500/25 border-purple-300/60 ring-1 ring-purple-300/40' : 'bg-white/7 hover:bg-white/12 border-white/12'}">
-                    <div class="flex items-center justify-between text-[10px] font-extrabold uppercase tracking-wider text-purple-300"><span>🧮 4. Maths / Reason</span><span>30m</span></div>
-                    <div class="text-[11.5px] font-semibold text-slate-100 mt-1 truncate">${meta.aptitude}</div>
+                  <button data-tab="aptitude" class="study-tab-btn text-left p-2.5 rounded-xl border transition ${currentTab === 'aptitude' ? 'bg-gradient-to-br from-purple-50 to-indigo-100/80 border-purple-400 shadow-sm ring-1 ring-purple-300' : 'bg-white/80 hover:bg-white border-indigo-100/90'}">
+                    <div class="flex items-center justify-between text-[10px] font-extrabold uppercase tracking-wider text-purple-700"><span>🧮 4. Maths / Reason</span><span>30m</span></div>
+                    <div class="text-[11.5px] font-bold text-slate-800 mt-1 truncate">${meta.aptitude}</div>
                   </button>
                 </div>
               </div>
 
-              <!-- Sleek Single-Row Segmented Command Tab Dock -->
-              <div class="relative z-10 flex items-center justify-between gap-2 mt-4 pt-3.5 border-t border-white/12 overflow-x-auto no-print">
-                <div class="inline-flex items-center gap-1 p-1 rounded-2xl bg-slate-950/45 border border-white/12 shrink-0">
+              <!-- Sleek Single-Row Light-Gradient Command Tab Dock -->
+              <div class="relative z-10 flex items-center justify-between gap-2 mt-4 pt-3.5 border-t border-indigo-200/70 overflow-x-auto no-print">
+                <div class="inline-flex items-center gap-1 p-1 rounded-2xl bg-white/85 border border-indigo-200/80 shadow-xs shrink-0">
                   ${tabs.map(t => `
                     <button data-tab="${t.id}" class="study-tab-btn whitespace-nowrap px-3 py-1.5 rounded-xl text-[11.5px] font-bold transition ${
                       currentTab === t.id
-                        ? 'bg-gradient-to-r from-white to-amber-50 text-slate-950 shadow-md ring-1 ring-amber-300'
-                        : 'text-slate-200 hover:text-white hover:bg-white/10'
+                        ? 'bg-gradient-to-r from-indigo-600 via-blue-600 to-violet-600 text-white shadow-md'
+                        : 'text-slate-700 hover:text-indigo-900 hover:bg-indigo-50'
                     }">${t.label}</button>
                   `).join('')}
                 </div>
                 ${DAY_TO_MAP_LAYER[currentDay] ? `
-                  <button id="btnDayOpenMap" class="whitespace-nowrap shrink-0 px-3.5 py-2 rounded-xl text-[11.5px] font-extrabold bg-gradient-to-r from-emerald-400 to-teal-400 hover:from-emerald-300 hover:to-teal-300 text-slate-950 shadow-lg shadow-emerald-950/40 transition">
+                  <button id="btnDayOpenMap" class="whitespace-nowrap shrink-0 px-3.5 py-2 rounded-xl text-[11.5px] font-extrabold bg-gradient-to-r from-emerald-500 to-teal-500 hover:from-emerald-400 hover:to-teal-400 text-white shadow-md transition">
                     🗺️ Interactive Map
                   </button>
                 ` : ''}
@@ -2148,6 +2346,7 @@
           review: new Array(mcqs.length).fill(false),
           idx: 0,
           secondsLeft: mcqs.length * 45, // 30 mins for 40 MCQs
+          totalSeconds: mcqs.length * 45,
           running: true,
           submitted: false,
           result: null,
@@ -2427,7 +2626,8 @@
         const accuracy = attemptedScored > 0 ? Math.round((right / attemptedScored) * 100) : 0;
 
         s.submitted = true;
-        s.result = { net, right, wrong, skippedE, blank, negLost, accuracy, secStats, answers: [...s.answers], ts: Date.now() };
+        const timeTakenSec = Math.max(1, (s.totalSeconds || s.mcqs.length * 45) - (s.secondsLeft || 0));
+        s.result = { net, right, wrong, skippedE, blank, negLost, accuracy, secStats, timeTakenSec, totalSec: (s.totalSeconds || s.mcqs.length * 45), answers: [...s.answers], ts: Date.now() };
 
         if (s.day > 0) {
           state.testResults[s.day] = s.result;
@@ -2508,6 +2708,22 @@
               </div>
             </div>
 
+            <!-- Detailed Post-CBT Performance Analysis -->
+            ${buildDetailedCBTAnalysisHTML({
+              total: s.mcqs.length,
+              net: r.net,
+              right: r.right,
+              wrong: r.wrong,
+              skipped: r.skippedE,
+              blank: r.blank,
+              negLost: r.negLost,
+              accuracy: r.accuracy,
+              timeTakenSec: r.timeTakenSec,
+              totalSec: r.totalSec,
+              secStats: r.secStats,
+              dayNum: s.day
+            })}
+
             <!-- Question-by-Question Review -->
             <div class="surface-card bg-white rounded-2xl border border-slate-200 p-5 shadow-sm">
               <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
@@ -2555,6 +2771,7 @@
           }).join('') || '<div class="text-xs text-slate-500 text-center py-4">No questions match this filter.</div>';
         }
         drawReview('all');
+        wireDetailedCBTAnalysisButtons(container);
 
         container.querySelectorAll('.rev-filter').forEach(btn => {
           btn.addEventListener('click', () => {
@@ -2593,8 +2810,8 @@
               <div class="relative z-10 flex flex-wrap items-center justify-between gap-3 mb-5">
                 <div>
                   <span class="inline-block px-2.5 py-0.5 rounded-full bg-amber-400/20 border border-amber-300/35 text-[11px] font-bold uppercase tracking-wider text-amber-300">BPSC AEDO Advt. No. 16/2026 • 935 Posts</span>
-                  <h1 class="day-hero-title text-2xl sm:text-3xl font-extrabold text-white mt-1.5">90-Day Preparation Command Center</h1>
-                  <p class="text-xs text-slate-300 mt-1">${Object.keys(BASE_DAYS).length} Full Days Loaded • ${Object.keys(BASE_DAYS).length * 40} BPSC MCQs • 732 PYQs • 139 Visual Diagrams • 43 Interactive Maps</p>
+                  <h1 class="day-hero-title text-2xl sm:text-3xl font-extrabold text-slate-900 mt-1.5">90-Day Preparation Command Center</h1>
+                  <p class="text-xs text-indigo-800 font-semibold mt-1">${Object.keys(BASE_DAYS).length} Full Days Loaded • ${Object.keys(BASE_DAYS).length * 40} BPSC MCQs • 732 PYQs • 139 Visual Diagrams • 43 Interactive Maps</p>
                 </div>
                 <div class="flex gap-2">
                   <button id="btnExportProgress" class="px-3.5 py-2 rounded-xl bg-white/12 hover:bg-white/20 border border-white/20 text-white text-xs font-bold transition">⬇ Export Backup</button>
@@ -2959,6 +3176,13 @@
         state.theme = e.target.value;
         saveState();
         applyThemeAndFont();
+        const themeLabels = {
+          light: '☀️ Light Mode ON',
+          reading: '👁️ Reading Mode (Eye Comfort) ON',
+          dark: '🌙 Dark Mode ON',
+          notebook: '📓 Notebook Mode ON'
+        };
+        if (typeof showToast === 'function') showToast(themeLabels[state.theme] || 'Theme updated');
       });
 
       document.getElementById('btnFontInc').addEventListener('click', () => {
@@ -5439,6 +5663,274 @@
 
       openDay(50, 'gs');
 
+      /* ==================== DETAILED POST-CBT PERFORMANCE ANALYSIS ENGINE ==================== */
+      function buildDetailedCBTAnalysisHTML(opts) {
+        const total = Math.max(1, opts.total || 40);
+        const net = Number(opts.net || 0);
+        const right = Number(opts.right || 0);
+        const wrong = Number(opts.wrong || 0);
+        const skipped = Number(opts.skipped || 0);
+        const blank = Number(opts.blank || 0);
+        const negLost = Number(opts.negLost || 0);
+        const accuracy = Math.round(Number(opts.accuracy || 0));
+        const timeTakenSec = Math.max(1, Number(opts.timeTakenSec || 60));
+        const totalSec = Math.max(timeTakenSec, Number(opts.totalSec || 1800));
+        const secStats = opts.secStats || {};
+        const dayNum = opts.dayNum || 0;
+
+        const netPct = Math.max(0, Math.min(100, Math.round((net / total) * 100)));
+        const cutoffMarks = +(total * 0.68).toFixed(1);
+        const borderlineMarks = +(total * 0.55).toFixed(1);
+        const gapToCutoff = +(net - cutoffMarks).toFixed(2);
+        const potentialScore = +(right).toFixed(2); // If wrong/blank were Safe Skipped via Option E
+        const savedIfSafeSkip = +(negLost).toFixed(2);
+        const attempted = right + wrong;
+        const avgSecPerQ = attempted > 0 ? Math.round(timeTakenSec / attempted) : Math.round(timeTakenSec / total);
+
+        // Selection Readiness Tier
+        let tierLabel = '🚨 Revision Required';
+        let tierColor = '#e11d48';
+        let tierBg = 'bg-rose-50 border-rose-200 text-rose-800';
+        let tierSummary = `Target safe cutoff (${cutoffMarks}/${total}) se ${Math.abs(gapToCutoff)} marks peeche hain. Pehle weakest section revise karke retake dein.`;
+        if (net >= cutoffMarks) {
+          tierLabel = '🔥 Selection Zone (Top Ranker)';
+          tierColor = '#059669';
+          tierBg = 'bg-emerald-50 border-emerald-300 text-emerald-900';
+          tierSummary = `Zabardast! Aap BPSC AEDO target cutoff (${cutoffMarks}/${total}) se +${gapToCutoff} marks upar hain. Isi accuracy ko lock rakhein!`;
+        } else if (net >= borderlineMarks) {
+          tierLabel = '⚡ Borderline — Push Accuracy';
+          tierColor = '#d97706';
+          tierBg = 'bg-amber-50 border-amber-300 text-amber-900';
+          tierSummary = `Aap safe cutoff (${cutoffMarks}/${total}) ke bilkul kareeb hain (sirf ${Math.abs(gapToCutoff)} marks gap). Negative marking kam karte hi Selection Zone mein aa jayenge!`;
+        }
+
+        // Speed Diagnosis
+        const idealSec = total >= 80 ? 72 : 45;
+        let speedTag = '✅ Ideal Exam Pace';
+        let speedNote = `Avg ${avgSecPerQ}s/question — BPSC CBT ke liye balanced speed hai.`;
+        if (avgSecPerQ < 15 && wrong >= 4) {
+          speedTag = '⚠️ Too Fast (Silly Mistake Risk)';
+          speedNote = `Sirf ${avgSecPerQ}s/question liya — jaldi mein Option (E) aur "Not/Incorrect" traps miss ho sakte hain.`;
+        } else if (avgSecPerQ > idealSec * 1.15) {
+          speedTag = '🐢 Slightly Slow Pace';
+          speedNote = `Avg ${avgSecPerQ}s/question — Maths/Reasoning mein shortcuts practice karke speed badhayein.`;
+        }
+
+        // Negative Risk Meter
+        const negRatio = right > 0 ? (negLost / right) : (negLost > 0 ? 1 : 0);
+        let riskLabel = '🟢 Low Risk (Disciplined)';
+        let riskClass = 'text-emerald-700 bg-emerald-50 border-emerald-200';
+        if (negRatio >= 0.25 || wrong >= Math.ceil(total * 0.25)) {
+          riskLabel = '🔴 High Negative Loss';
+          riskClass = 'text-rose-700 bg-rose-50 border-rose-200';
+        } else if (negRatio >= 0.12) {
+          riskLabel = '🟡 Moderate Guessing Risk';
+          riskClass = 'text-amber-800 bg-amber-50 border-amber-200';
+        }
+
+        // Section-wise deep analysis
+        const secRows = Object.entries(secStats).map(([sec, st]) => {
+          const rC = st.right || 0;
+          const wC = st.wrong || 0;
+          const skC = (st.skippedE || 0) + (st.skipped || 0);
+          const blC = st.blank || 0;
+          const tot = st.total || (rC + wC + skC + blC) || 1;
+          const att = rC + wC;
+          const acc = att > 0 ? Math.round((rC / att) * 100) : 0;
+          const secNet = +(rC - (wC + blC) / 3).toFixed(2);
+          const secPct = Math.round((rC / tot) * 100);
+          return { sec, rC, wC, skC, blC, tot, acc, secNet, secPct };
+        });
+        const sortedByAcc = secRows.slice().sort((a, b) => b.acc - a.acc);
+        const strongest = sortedByAcc[0] || null;
+        const weakest = sortedByAcc.length > 1 ? sortedByAcc[sortedByAcc.length - 1] : null;
+
+        // Map weakest section name to Day tab key for 1-click revision
+        let weakestTabKey = 'gs';
+        if (weakest) {
+          const wl = weakest.sec.toLowerCase();
+          if (wl.includes('bihar') || wl.includes('hindi') || wl.includes('english')) weakestTabKey = 'bihar';
+          else if (wl.includes('ca') || wl.includes('current')) weakestTabKey = 'ca';
+          else if (wl.includes('apt') || wl.includes('math') || wl.includes('reason')) weakestTabKey = 'aptitude';
+        }
+
+        // Personalized Hinglish Action Plan
+        const tips = [];
+        if (weakest && weakest.acc < 75) {
+          tips.push(`<b>1. Weakest Section First:</b> <b>${weakest.sec}</b> mein accuracy <b>${weakest.acc}%</b> (Net: ${weakest.secNet}) rahi — pehle is section ke notes aur Teacher Mode 15 min revise karein.`);
+        }
+        if (negLost >= 1) {
+          tips.push(`<b>2. Negative Penalty Control:</b> Aapke <b>−${negLost.toFixed(2)} marks</b> wrong/blank mein kate. Agar doubtful questions par <b>Option (E) Safe Skip</b> chunte, toh net score seedha <b>${potentialScore.toFixed(2)} / ${total}</b> pahunch jaata!`);
+        }
+        if (blank > 0) {
+          tips.push(`<b>3. Blank Penalty Alert:</b> Aapne <b>${blank} questions blank</b> chhode (jisse −${(blank/3).toFixed(2)} marks kate). BPSC AEDO mein hamesha unsure question par <b>Option (E)</b> mark karein, blank kabhi na chhodein.`);
+        }
+        if (wrong > 0) {
+          tips.push(`<b>${tips.length + 1}. Mistakes Lock-In:</b> Saare <b>${wrong} galat sawaal</b> Mistakes Bank mein aa chuke hain — abhi <b>Smart Flashcards (Mistakes Deck)</b> se 5 min mein inhe permanent memory mein lock kar lein.`);
+        }
+        if (!tips.length) {
+          tips.push(`<b>1. Flawless Execution!</b> Zero negative loss — ab agla 5-Day Cumulative Mock ya next Day target karein.`);
+        }
+
+        // SVG Circular Gauge math
+        const radius = 42;
+        const circ = 2 * Math.PI * radius;
+        const dashOffset = circ * (1 - netPct / 100);
+
+        return `
+          <div class="surface-card bg-white rounded-2xl border border-indigo-200/80 p-5 shadow-md space-y-5 animate-fade-in">
+            <!-- Analysis Header -->
+            <div class="flex flex-wrap items-center justify-between gap-2 pb-3 border-b border-slate-200">
+              <div>
+                <span class="text-[11px] font-extrabold uppercase tracking-wider text-indigo-600">Deep Post-CBT Performance Diagnostics</span>
+                <h3 class="text-lg font-extrabold text-slate-900">📊 Detailed Test Analysis &amp; Rank Mentor Report</h3>
+              </div>
+              <span class="px-3 py-1 rounded-full border text-xs font-extrabold ${tierBg}">${tierLabel}</span>
+            </div>
+
+            <!-- Row 1: Readiness Gauge + Speed + Negative Audit -->
+            <div class="grid md:grid-cols-3 gap-4">
+              <!-- Readiness Donut Gauge -->
+              <div class="p-4 rounded-2xl bg-slate-50 border border-slate-200 flex items-center gap-4">
+                <svg viewBox="0 0 110 110" width="88" height="88" class="shrink-0">
+                  <circle cx="55" cy="55" r="${radius}" fill="none" stroke="#e2e8f0" stroke-width="10" />
+                  <circle cx="55" cy="55" r="${radius}" fill="none" stroke="${tierColor}" stroke-width="10"
+                    stroke-linecap="round" stroke-dasharray="${circ.toFixed(1)}" stroke-dashoffset="${dashOffset.toFixed(1)}"
+                    transform="rotate(-90 55 55)" />
+                  <text x="55" y="53" text-anchor="middle" font-size="18" font-weight="800" fill="#0f172a">${netPct}%</text>
+                  <text x="55" y="68" text-anchor="middle" font-size="9" font-weight="700" fill="#64748b">NET SCORE</text>
+                </svg>
+                <div class="min-w-0 text-xs space-y-1">
+                  <div class="font-extrabold text-slate-800">BPSC Cutoff Benchmark</div>
+                  <div class="text-[11px] text-slate-600">Target Cutoff (68%): <b>${cutoffMarks} / ${total}</b></div>
+                  <div class="text-[11px] font-bold ${gapToCutoff >= 0 ? 'text-emerald-700' : 'text-rose-700'}">
+                    ${gapToCutoff >= 0 ? `✅ +${gapToCutoff} marks above cutoff` : `⚠️ ${Math.abs(gapToCutoff)} marks below cutoff`}
+                  </div>
+                  <div class="text-[11px] text-slate-500 leading-snug pt-0.5">${tierSummary}</div>
+                </div>
+              </div>
+
+              <!-- Time & Speed Diagnostics -->
+              <div class="p-4 rounded-2xl bg-sky-50/70 border border-sky-200 flex flex-col justify-between text-xs space-y-2">
+                <div class="flex items-center justify-between">
+                  <span class="font-extrabold text-sky-900">⏱️ Time &amp; Speed Audit</span>
+                  <span class="px-2 py-0.5 rounded-full bg-white border border-sky-200 text-[10px] font-extrabold text-sky-800">${speedTag}</span>
+                </div>
+                <div class="grid grid-cols-2 gap-2 text-center">
+                  <div class="p-2 rounded-xl bg-white border border-sky-100">
+                    <div class="text-base font-extrabold font-mono text-slate-900">${formatSec(timeTakenSec)}</div>
+                    <div class="text-[10px] font-semibold text-slate-500">Time Taken</div>
+                  </div>
+                  <div class="p-2 rounded-xl bg-white border border-sky-100">
+                    <div class="text-base font-extrabold font-mono text-indigo-700">${avgSecPerQ}s / Q</div>
+                    <div class="text-[10px] font-semibold text-slate-500">Avg Pace</div>
+                  </div>
+                </div>
+                <div class="text-[11px] text-slate-600 leading-snug">${speedNote}</div>
+              </div>
+
+              <!-- Negative Marking & Option-E What-If Simulator -->
+              <div class="p-4 rounded-2xl bg-amber-50/70 border border-amber-200 flex flex-col justify-between text-xs space-y-2">
+                <div class="flex items-center justify-between">
+                  <span class="font-extrabold text-amber-950">⚖️ −1/3 Negative Audit</span>
+                  <span class="px-2 py-0.5 rounded-full border text-[10px] font-extrabold ${riskClass}">${riskLabel}</span>
+                </div>
+                <div class="space-y-1 text-[11px]">
+                  <div class="flex justify-between"><span>Gross Marks (+1 Right):</span><b class="text-emerald-700">+${right.toFixed(2)}</b></div>
+                  <div class="flex justify-between"><span>Penalty Lost (−1/3):</span><b class="text-rose-700">−${negLost.toFixed(2)}</b></div>
+                  <div class="flex justify-between pt-1 border-t border-amber-200"><span><b>What-If Safe Skip (E):</b></span><b class="text-indigo-700">${potentialScore.toFixed(2)} / ${total} (+${savedIfSafeSkip})</b></div>
+                </div>
+                <div class="text-[11px] text-amber-900 leading-snug">Safe Skip (E) mastery se aap turant <b>+${savedIfSafeSkip} marks</b> bacha sakte the!</div>
+              </div>
+            </div>
+
+            <!-- Row 2: Section-Wise Deep Performance Table -->
+            ${secRows.length ? `
+              <div>
+                <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
+                  <div class="text-xs font-extrabold uppercase tracking-wide text-slate-600">📌 Section-Wise Deep Diagnostic Matrix</div>
+                  <div class="flex flex-wrap gap-1.5 text-[11px] font-bold">
+                    ${strongest ? `<span class="px-2.5 py-0.5 rounded-full bg-emerald-100 text-emerald-800">💪 Strongest: ${strongest.sec} (${strongest.acc}%)</span>` : ''}
+                    ${weakest ? `<span class="px-2.5 py-0.5 rounded-full bg-rose-100 text-rose-800">🎯 Focus First: ${weakest.sec} (${weakest.acc}%)</span>` : ''}
+                  </div>
+                </div>
+                <div class="overflow-x-auto rounded-xl border border-slate-200">
+                  <table class="w-full text-xs text-left border-collapse">
+                    <thead>
+                      <tr class="bg-slate-900 text-amber-300">
+                        <th class="px-3 py-2 font-bold">Section</th>
+                        <th class="px-3 py-2 text-center font-bold">Right</th>
+                        <th class="px-3 py-2 text-center font-bold">Wrong</th>
+                        <th class="px-3 py-2 text-center font-bold">Skip/Blank</th>
+                        <th class="px-3 py-2 text-center font-bold">Net Marks</th>
+                        <th class="px-3 py-2 font-bold">Accuracy</th>
+                        <th class="px-3 py-2 text-center font-bold">Verdict</th>
+                      </tr>
+                    </thead>
+                    <tbody class="divide-y divide-slate-200">
+                      ${secRows.map(row => {
+                        const verdict = row.acc >= 80 ? '<span class="px-2 py-0.5 rounded-full bg-emerald-100 text-emerald-800 text-[10px] font-extrabold">🔥 Strong</span>'
+                          : (row.acc >= 60 ? '<span class="px-2 py-0.5 rounded-full bg-amber-100 text-amber-900 text-[10px] font-extrabold">👍 Steady</span>'
+                          : '<span class="px-2 py-0.5 rounded-full bg-rose-100 text-rose-800 text-[10px] font-extrabold">⚠️ Revise</span>');
+                        const barClr = row.acc >= 80 ? 'bg-emerald-500' : (row.acc >= 60 ? 'bg-amber-500' : 'bg-rose-500');
+                        return `
+                          <tr class="bg-white hover:bg-indigo-50/50">
+                            <td class="px-3 py-2 font-extrabold text-slate-800">${row.sec}</td>
+                            <td class="px-3 py-2 text-center font-bold text-emerald-700">${row.rC}</td>
+                            <td class="px-3 py-2 text-center font-bold text-rose-700">${row.wC}</td>
+                            <td class="px-3 py-2 text-center text-slate-600">${row.skC + row.blC}</td>
+                            <td class="px-3 py-2 text-center font-extrabold ${row.secNet >= 0 ? 'text-indigo-700' : 'text-rose-700'}">${row.secNet.toFixed(2)}</td>
+                            <td class="px-3 py-2 min-w-[110px]">
+                              <div class="flex items-center gap-2">
+                                <div class="flex-1 h-2 bg-slate-200 rounded-full overflow-hidden"><div class="h-full ${barClr} rounded-full" style="width:${row.acc}%"></div></div>
+                                <span class="font-bold text-slate-700 w-9 text-right">${row.acc}%</span>
+                              </div>
+                            </td>
+                            <td class="px-3 py-2 text-center">${verdict}</td>
+                          </tr>
+                        `;
+                      }).join('')}
+                    </tbody>
+                  </table>
+                </div>
+              </div>
+            ` : ''}
+
+            <!-- Row 3: Personalized Hinglish Mentor Action Plan + 1-Click Next Steps -->
+            <div class="p-4 rounded-2xl bg-gradient-to-br from-indigo-50 via-white to-amber-50/60 border border-indigo-200 space-y-3">
+              <div class="flex flex-wrap items-center justify-between gap-2">
+                <div class="text-xs font-extrabold text-indigo-900">🧠 Personalized Mentor Action Plan (Next 15 Minutes)</div>
+                <div class="flex flex-wrap gap-1.5">
+                  <button type="button" class="btn-analysis-flash px-3 py-1.5 rounded-xl bg-purple-600 hover:bg-purple-500 text-white text-[11px] font-extrabold transition">⚡ Revise Mistakes Flashcards</button>
+                  ${dayNum > 0 ? `<button type="button" data-weaktab="${weakestTabKey}" data-weakday="${dayNum}" class="btn-analysis-revise px-3 py-1.5 rounded-xl bg-slate-900 hover:bg-slate-700 text-amber-300 text-[11px] font-extrabold transition">📘 Open Weakest Section Notes</button>` : ''}
+                </div>
+              </div>
+              <ul class="space-y-1.5 text-xs text-slate-700 leading-relaxed list-none pl-0">
+                ${tips.map(t => `<li class="flex items-start gap-2"><span class="text-indigo-600 font-bold">▸</span><span>${t}</span></li>`).join('')}
+              </ul>
+            </div>
+          </div>
+        `;
+      }
+
+      function wireDetailedCBTAnalysisButtons(container) {
+        if (!container) return;
+        container.querySelectorAll('.btn-analysis-flash').forEach(btn => {
+          btn.addEventListener('click', () => {
+            flashSource = 'mistakes';
+            buildFlashcardsFromSource('mistakes');
+            activeView = 'flashcards';
+            renderMain();
+          });
+        });
+        container.querySelectorAll('.btn-analysis-revise').forEach(btn => {
+          btn.addEventListener('click', () => {
+            openDay(Number(btn.dataset.weakday), btn.dataset.weaktab || 'gs');
+          });
+        });
+      }
+
+
       /* ==================== EVERY-5-DAY & 100-MCQ MEGA CBT MOCK ARENA ==================== */
       let activeMockSession = null;
       let mockTimerInterval = null;
@@ -5554,6 +6046,7 @@
           marked: {},       // { idx: true }
           currentIdx: 0,
           remainingSec: durationMins * 60,
+          totalSeconds: durationMins * 60,
           submitted: false,
           report: null
         };
@@ -5615,7 +6108,7 @@
         activeMockSession.report = {
           net, right, wrong, skipped, negLost, accuracy,
           total: activeMockSession.questions.length,
-          secStats, wrongItems, ts: Date.now()
+          secStats, wrongItems, timeTakenSec: Math.max(1, (activeMockSession.totalSeconds || 7200) - (activeMockSession.remainingSec || 0)), totalSec: (activeMockSession.totalSeconds || 7200), ts: Date.now()
         };
 
         const prev = state.mockResults[activeMockSession.mockId];
@@ -5660,7 +6153,7 @@
               <div class="relative z-10 flex flex-wrap items-center justify-between gap-3">
                 <div>
                   <span class="inline-block px-2.5 py-0.5 rounded-full bg-amber-400/20 border border-amber-300/35 text-[11px] font-bold uppercase text-amber-300">BPSC AEDO CBT Simulator • +1 / −1/3 Negative • 5 Options (A–E)</span>
-                  <h1 class="day-hero-title text-2xl sm:text-3xl font-extrabold text-white mt-1.5">🏆 Every-5-Day &amp; 100-MCQ Mega Mock Arena</h1>
+                  <h1 class="day-hero-title text-2xl sm:text-3xl font-extrabold text-slate-900 mt-1.5">🏆 Every-5-Day &amp; 100-MCQ Mega Mock Arena</h1>
                   <p class="text-xs text-slate-300 mt-1">Har 5 din ke baad 100-Question Cumulative CBT Mock (Days 1–5, 6–10 ... 46–50) + Custom Full-Syllabus Mega Mocks!</p>
                 </div>
                 <div class="flex flex-wrap gap-2">
@@ -5888,23 +6381,21 @@
               </div>
             </div>
 
-            <!-- Section Breakdown -->
-            <div class="surface-card bg-white rounded-2xl border border-slate-200 p-5">
-              <h2 class="font-bold text-base mb-3">📊 Section-Wise Performance</h2>
-              <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-3">
-                ${Object.entries(r.secStats).map(([sec, st]) => {
-                  const att = st.right + st.wrong;
-                  const acc = att ? Math.round((st.right / att) * 100) : 0;
-                  return `
-                    <div class="p-3 rounded-xl bg-slate-50 border border-slate-200">
-                      <div class="text-xs font-extrabold text-slate-800 truncate">${sec}</div>
-                      <div class="text-lg font-extrabold text-indigo-700 mt-1">${acc}% acc</div>
-                      <div class="text-[11px] text-slate-500">✅ ${st.right} • ❌ ${st.wrong} • ⏭ ${st.skipped}</div>
-                    </div>
-                  `;
-                }).join('')}
-              </div>
-            </div>
+            <!-- Detailed Post-CBT Performance Analysis -->
+            ${buildDetailedCBTAnalysisHTML({
+              total: r.total,
+              net: r.net,
+              right: r.right,
+              wrong: r.wrong,
+              skipped: r.skipped,
+              blank: 0,
+              negLost: r.negLost,
+              accuracy: r.accuracy,
+              timeTakenSec: r.timeTakenSec,
+              totalSec: r.totalSec,
+              secStats: r.secStats,
+              dayNum: 0
+            })}
 
             <!-- Detailed Solution Review -->
             <div class="surface-card bg-white rounded-2xl border border-slate-200 p-5">
@@ -5937,6 +6428,7 @@
           </div>
         `;
 
+        wireDetailedCBTAnalysisButtons(main);
         document.getElementById('btnBackToArena').addEventListener('click', () => {
           activeMockSession = null;
           renderMockArena(main);
@@ -6032,7 +6524,7 @@ ${v.example ? '📌 ' + v.example : ''}`
             <div class="day-hero-banner rounded-2xl p-5 flex flex-wrap items-center justify-between gap-3">
               <div class="relative z-10">
                 <span class="text-[11px] font-bold uppercase text-amber-300">Active Recall Engine</span>
-                <h1 class="day-hero-title text-2xl font-extrabold text-white mt-0.5">⚡ Smart Flip Flashcards</h1>
+                <h1 class="day-hero-title text-2xl font-extrabold text-slate-900 mt-0.5">⚡ Smart Flip Flashcards</h1>
               </div>
               <div class="relative z-10 flex flex-wrap items-center gap-2">
                 <select id="flashSourceSelect" class="bg-slate-900/90 border border-amber-300/40 text-xs font-bold rounded-xl px-3 py-2 text-white">
@@ -6357,30 +6849,58 @@ ${v.example ? '📌 ' + v.example : ''}`
         if (window.innerWidth < 1024 && typeof closeMobileSidebar === 'function') closeMobileSidebar();
       });
 
-      // === CLICK-TO-ZOOM SVG VISUAL LIGHTBOX ===
+      // === UNIVERSAL CLICK-TO-ZOOM SVG VISUAL LIGHTBOX (ALL 139 SVGs across GS, Bihar, CA, Maths) ===
       (function initSvgLightbox() {
         const modal = document.getElementById('svgLightboxModal');
         const canvas = document.getElementById('svgLightboxCanvas');
         const titleEl = document.getElementById('svgLightboxTitle');
         const closeBtn = document.getElementById('btnCloseSvgLightbox');
+        const btnIn = document.getElementById('btnSvgZoomIn');
+        const btnOut = document.getElementById('btnSvgZoomOut');
+        const btnReset = document.getElementById('btnSvgZoomReset');
+        const readout = document.getElementById('svgZoomReadout');
         if (!modal || !canvas) return;
+
+        let zoomScale = 1;
+        function applyZoom() {
+          const svgEl = canvas.querySelector('svg');
+          if (svgEl) {
+            svgEl.style.transform = `scale(${zoomScale})`;
+            svgEl.style.transformOrigin = 'top center';
+            svgEl.style.transition = 'transform 0.15s ease';
+          }
+          if (readout) readout.textContent = Math.round(zoomScale * 100) + '%';
+        }
         function closeLightbox() {
           modal.classList.add('hidden');
           modal.classList.remove('flex');
           canvas.innerHTML = '';
+          zoomScale = 1;
         }
         document.addEventListener('click', (e) => {
-          const wrap = e.target.closest('.study-content .svg-wrap');
-          if (!wrap) return;
-          const svg = wrap.querySelector('svg');
+          // Match ANY SVG or SVG wrapper inside .study-content (GS, Bihar, CA, Maths/Reasoning)
+          const directSvg = e.target.closest('.study-content svg');
+          const wrap = e.target.closest('.study-content .svg-wrap, .study-content .svg-container, .study-content .svg-diagram, .study-content figure');
+          const svg = directSvg || (wrap ? wrap.querySelector('svg') : null);
           if (!svg) return;
-          const cap = wrap.querySelector('.svg-caption');
+          const cap = wrap ? wrap.querySelector('.svg-caption, figcaption') : null;
           titleEl.textContent = cap ? cap.textContent.trim() : 'Visual Diagram — Zoom View';
           canvas.innerHTML = '';
-          canvas.appendChild(svg.cloneNode(true));
+          const clone = svg.cloneNode(true);
+          clone.removeAttribute('width');
+          clone.removeAttribute('height');
+          clone.style.width = '100%';
+          clone.style.maxWidth = '1060px';
+          clone.style.height = 'auto';
+          canvas.appendChild(clone);
+          zoomScale = 1;
+          applyZoom();
           modal.classList.remove('hidden');
           modal.classList.add('flex');
         });
+        if (btnIn) btnIn.addEventListener('click', () => { zoomScale = Math.min(2.5, +(zoomScale + 0.25).toFixed(2)); applyZoom(); });
+        if (btnOut) btnOut.addEventListener('click', () => { zoomScale = Math.max(0.75, +(zoomScale - 0.25).toFixed(2)); applyZoom(); });
+        if (btnReset) btnReset.addEventListener('click', () => { zoomScale = 1; applyZoom(); });
         if (closeBtn) closeBtn.addEventListener('click', closeLightbox);
         modal.addEventListener('click', (e) => { if (e.target === modal) closeLightbox(); });
         document.addEventListener('keydown', (e) => { if (e.key === 'Escape' && !modal.classList.contains('hidden')) closeLightbox(); });
